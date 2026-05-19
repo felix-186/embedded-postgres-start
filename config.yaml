@@ -1,0 +1,19 @@
+username: root
+password:
+database: postgres
+port: 5432
+version: "14"
+runtime_path: ./pg/runtime
+cache_path: ./pg/cache
+data_path: ./pg/data
+locale: C
+encoding: UTF8
+start_timeout: 45s
+#listen_addresses: ""
+remote_access_method: md5
+#remote_access_cidrs: []
+start_parameters:
+  max_connections: "200"
+listen_addresses: "*"
+remote_access_cidrs:
+  - 0.0.0.0/0
